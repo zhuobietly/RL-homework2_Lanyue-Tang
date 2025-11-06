@@ -1,0 +1,13 @@
+[Q3] Average V(pi) over state space (five loaded policies):
+  pi_uniform:  V(pi) = -38.451305
+  pi_rand-2:  V(pi) = -39.929889
+  pi_rand-3:  V(pi) = -40.447233
+  pi_rand-4:  V(pi) = -40.534221
+  pi_rand-5:  V(pi) = -40.446874
+
+[Q4] One-step greedy improvement for each loaded policy:
+  pi_uniform -> greedy(pi): V(pi_new) = -4.636676  (Δ = 33.814629)
+  pi_rand-2 -> greedy(pi): V(pi_new) = -7.458574  (Δ = 32.471315)
+  pi_rand-3 -> greedy(pi): V(pi_new) = -8.124695  (Δ = 32.322538)
+  pi_rand-4 -> greedy(pi): V(pi_new) = -8.344222  (Δ = 32.189999)
+  pi_rand-5 -> greedy(pi): V(pi_new) = -7.098389  (Δ = 33.348485)
